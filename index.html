@@ -1,157 +1,161 @@
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Meu Blog Tech</title>
-  <style>
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Blog Tech</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
 
-    body {
-      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-      background-color: #f0f2f5;
-      color: #333;
-      padding: 20px;
-      line-height: 1.6;
-    }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #09090b; /* Preto profundo no fundo */
+            color: #f4f4f5;
+            padding: 20px;
+            line-height: 1.6;
+        }
 
-    header {
-      background-color: #183C63;
-      color: #FFFFFF;
-      text-align: center;
-      max-width: 800px;
-      margin: 0 auto 24px auto;
-      padding: 32px 20px;
-      border-bottom: 6px solid #cf1010;
-      border-radius: 10px;
-      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
-    }
+        header {
+            /* Degradê sutil de roxo escuro para azul escuro */
+            background: linear-gradient(135deg, #2e1065 0%, #172554 100%);
+            color: #ffffff;
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto 24px auto;
+            padding: 32px 20px;
+            border-bottom: 5px solid #8b5cf6; /* Destaque em roxo vibrante */
+            border-radius: 10px;
+            box-shadow: 0 4px 20px rgba(139, 92, 246, 0.25);
+        }
 
-    header h1 {
-      font-size: 2.2rem;
-      margin-bottom: 8px;
-    }
+        header h1 {
+            font-size: 2.2rem;
+            margin-bottom: 8px;
+        }
 
-    header p {
-      font-size: 1.1rem;
-      opacity: 0.9;
-    }
+        header p {
+            font-size: 1.1rem;
+            color: #93c5fd; /* Azul claro suave para o subtítulo */
+        }
 
-    main {
-      max-width: 800px;
-      margin: 0 auto;
-    }
+        main {
+            max-width: 800px;
+            margin: 0 auto;
+        }
 
-    article {
-      background-color: #FFFFFF;
-      color: #183C63;
-      padding: 24px;
-      border-radius: 10px;
-      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
-      display: flex;
-      gap: 24px;
-      align-items: center;
-    }
+        article {
+            background-color: #12121a; /* Preto azulado para o card */
+            color: #f4f4f5;
+            padding: 24px;
+            border-radius: 10px;
+            border: 1px solid #27273a;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.6);
+            display: flex;
+            gap: 24px;
+            align-items: center;
+        }
 
-    article img {
-      width: 150px;
-      height: 150px;
-      object-fit: cover;
-      border-radius: 12px;
-      border: 2px solid #183C63;
-      flex-shrink: 0;
-    }
+        article img {
+            width: 150px;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 12px;
+            border: 2px solid #3b82f6; /* Borda azul elétrica na imagem */
+            flex-shrink: 0;
+        }
 
-    .post-conteudo h2 {
-      font-size: 1.6rem;
-      margin-bottom: 4px;
-    }
+        .post-conteudo h2 {
+            font-size: 1.6rem;
+            margin-bottom: 4px;
+            color: #a78bfa; /* Título do post em roxo claro */
+        }
 
-    .artigo-autor {
-      font-size: 0.9rem;
-      color: #666;
-      font-weight: 600;
-      margin-bottom: 12px;
-    }
+        .artigo-autor {
+            font-size: 0.9rem;
+            color: #60a5fa; /* Nome do autor em azul */
+            font-weight: 600;
+            margin-bottom: 12px;
+        }
 
-    .post-texto {
-      color: #2c3e50;
-      margin-bottom: 16px;
-    }
+        .post-texto {
+            color: #d4d4d8; /* Cinza bem claro para leitura confortável */
+            margin-bottom: 16px;
+        }
 
-    .botoes-reacao {
-      display: flex;
-      gap: 10px;
-    }
+        .botoes-reacao {
+            display: flex;
+            gap: 10px;
+        }
 
-    button {
-      background-color: #f8f9fa;
-      border: 1px solid #d1d5db;
-      border-radius: 20px;
-      padding: 6px 14px;
-      font-size: 1rem;
-      cursor: pointer;
-      display: flex;
-      align-items: center;
-      gap: 6px;
-      transition: all 0.2s ease;
-    }
+        button {
+            background-color: #1e1b4b; /* Fundo azul-arroxeado escuro */
+            color: #ffffff;
+            border: 1px solid #6366f1;
+            border-radius: 20px;
+            padding: 6px 14px;
+            font-size: 1rem;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            transition: all 0.2s ease;
+        }
 
-    button:hover {
-      background-color: #e2e8f0;
-      transform: scale(1.05);
-    }
+        button:hover {
+            background-color: #7c3aed; /* Fica roxo vibrante ao passar o mouse */
+            border-color: #38bdf8;
+            transform: scale(1.05);
+        }
 
-    @media (max-width: 600px) {
-      article {
-        flex-direction: column;
-        text-align: center;
-      }
-
-      .botoes-reacao {
-        justify-content: center;
-      }
-    }
-  </style>
+        @media (max-width: 600px) {
+            article {
+                flex-direction: column;
+                text-align: center;
+            }
+            .botoes-reacao {
+                justify-content: center;
+            }
+        }
+    </style>
 </head>
 <body>
 
-  <header>
-    <h1>Meu blog tech</h1>
-    <p>Vou compartilhar conhecimentos sobre tecnologia e programação</p>
-  </header>
+    <header>
+        <h1>Meu blog tech</h1>
+        <p>Vou compartilhar conhecimentos sobre tecnologia e programação</p>
+    </header>
 
-  <main>
-    <article>
-      <!-- Tenta carregar logo.png; se não achar, tenta logo.jpg e logo.jpeg -->
-      <img src="logo.png" 
-           onerror="if(this.src.endsWith('logo.png')){this.src='logo.jpg'}else if(this.src.endsWith('logo.jpg')){this.src='logo.jpeg'}" 
-           alt="Logotipo Tech & Educat: livro aberto com circuitos digitais e lâmpada acesa">
+    <main>
+        <article>
+            <!-- Tenta carregar logo.png; se não achar, tenta logo.jpg e logo.jpeg -->
+            <img src="logo.png" 
+                 onerror="if(this.src.endsWith('logo.png')){this.src='logo.jpg'}else if(this.src.endsWith('logo.jpg')){this.src='logo.jpeg'}" 
+                 alt="Logotipo Tech & Educat: livro aberto com circuitos digitais e lâmpada acesa">
+            
+            <div class="post-conteudo">
+                <h2>Meu primeiro post</h2>
+                <p class="artigo-autor">Por: Lucas Vinicius</p>
+                <p class="post-texto">Boas-vindas ao meu novo blog! Aqui vou compartilhar dicas de programação e curiosidades da área de tecnologia.</p>
+                
+                <div class="botoes-reacao">
+                    <button onclick="curtir(this)">❤️ <span>0</span></button>
+                    <button onclick="curtir(this)">👎 <span>0</span></button>
+                </div>
+            </div>
+        </article>
+    </main>
 
-      <div class="post-conteudo">
-        <h2>Meu primeiro post</h2>
-        <p class="artigo-autor">Por: Lucas Vinicius</p>
-        <p class="post-texto">Boas-vindas ao meu novo blog! Aqui vou compartilhar dicas de programação e curiosidades da área de tecnologia.</p>
-        
-        <div class="botoes-reacao">
-          <button onclick="curtir(this)">❤️ <span>0</span></button>
-          <button onclick="curtir(this)">👎 <span>0</span></button>
-        </div>
-      </div>
-    </article>
-  </main>
-
-  <script>
-    function curtir(botao) {
-      const contador = botao.querySelector('span');
-      let numeroAtual = parseInt(contador.innerText);
-      contador.innerText = numeroAtual + 1;
-    }
-  </script>
+    <script>
+        function curtir(botao) {
+            const contador = botao.querySelector('span');
+            let numeroAtual = parseInt(contador.innerText);
+            contador.innerText = numeroAtual + 1;
+        }
+    </script>
 
 </body>
 </html>
