@@ -54,15 +54,15 @@
       box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
       display: flex;
       gap: 24px;
-      align-items: flex-start;
+      align-items: center;
     }
 
     article img {
-      width: 130px;
-      height: 130px;
+      width: 150px;
+      height: 150px;
       object-fit: cover;
-      border-radius: 8px;
-      border: 2px solid #e1e4e8;
+      border-radius: 12px;
+      border: 2px solid #183C63;
       flex-shrink: 0;
     }
 
@@ -109,7 +109,6 @@
     @media (max-width: 600px) {
       article {
         flex-direction: column;
-        align-items: center;
         text-align: center;
       }
 
@@ -128,7 +127,8 @@
 
   <main>
     <article>
-      <img src="https://unsplash.com" alt="Placa de circuito e tecnologia">
+      <!-- Certifique-se de que o arquivo se chama logo.jpg e está na mesma pasta -->
+      <img src="logo.jpg" alt="Logotipo Tech & Educat: livro aberto com circuitos digitais e lâmpada acesa">
 
       <div class="post-conteudo">
         <h2>Meu primeiro post</h2>
