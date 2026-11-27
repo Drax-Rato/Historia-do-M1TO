@@ -127,8 +127,10 @@
 
   <main>
     <article>
-      <!-- Certifique-se de que o arquivo se chama logo.jpg e está na mesma pasta -->
-      <img src="logo.jpg" alt="Logotipo Tech & Educat: livro aberto com circuitos digitais e lâmpada acesa">
+      <!-- Tenta carregar logo.png; se não achar, tenta logo.jpg e logo.jpeg -->
+      <img src="logo.png" 
+           onerror="if(this.src.endsWith('logo.png')){this.src='logo.jpg'}else if(this.src.endsWith('logo.jpg')){this.src='logo.jpeg'}" 
+           alt="Logotipo Tech & Educat: livro aberto com circuitos digitais e lâmpada acesa">
 
       <div class="post-conteudo">
         <h2>Meu primeiro post</h2>
@@ -153,4 +155,3 @@
 
 </body>
 </html>
-
